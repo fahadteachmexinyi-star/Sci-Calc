@@ -1,7 +1,6 @@
 import streamlit as st
 import numpy as np
 import statistics as stats
-from scipy import stats as scipy_stats
 import math
 
 # ---------------- PAGE CONFIG ----------------
